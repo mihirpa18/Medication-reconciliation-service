@@ -1,0 +1,38 @@
+{
+  "dose_ranges": [
+    {
+      "drug": "metformin",
+      "min_dose_mg": 500,
+      "max_dose_mg": 2000,
+      "note": "Typical adult range"
+    },
+    {
+      "drug": "warfarin",
+      "min_dose_mg": 1,
+      "max_dose_mg": 10,
+      "note": "Highly variable; any cross-source difference is significant"
+    }
+  ],
+  "blacklisted_combinations": [
+    {
+      "drugs": ["warfarin", "aspirin"],
+      "reason": "Increased bleeding risk — anticoagulant + antiplatelet"
+    },
+    {
+      "drugs": ["warfarin", "ibuprofen"],
+      "reason": "NSAIDs potentiate anticoagulant effect"
+    },
+    {
+      "drugs": ["lisinopril", "spironolactone"],
+      "reason": "Risk of hyperkalemia in CKD patients"
+    },
+    {
+      "drugs": ["simvastatin", "amiodarone"],
+      "reason": "Increased risk of myopathy"
+    },
+    {
+      "drugs": ["metformin", "contrast_dye"],
+      "reason": "Risk of lactic acidosis — hold before imaging"
+    }
+  ]
+}
